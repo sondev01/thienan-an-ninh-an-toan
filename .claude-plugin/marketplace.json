@@ -1,0 +1,16 @@
+{
+  "name": "thienan-an-ninh-an-toan",
+  "owner": {
+    "name": "Phòng An ninh và An toàn"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng An ninh và An toàn: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-an-ninh-an-toan",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng An ninh và An toàn: 3 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
